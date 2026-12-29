@@ -65,8 +65,8 @@ Sonic Adventure DX (Steam) 비공식 한국어 패치입니다. 이야기 자막
 글꼴은 Noto Sans KR로 그렸습니다([SIL Open Font License 1.1](NOTO_LICENSE.txt)). 게임 원본 파일은 들어 있지 않으며 정품 게임이 필요합니다. Sonic, SEGA는 각 소유자의 상표이며 이 패치와 관련이 없습니다.
 
 ## 한국어 패치 목록
-- [Field of Glory II](https://github.com/moonhosang/kor-Field-of-Glory-2)
-- [Field of Glory II: Medieval](https://github.com/moonhosang/kor-Field-of-Glory-2-Medieval)
-- [Sengoku Jidai](https://github.com/moonhosang/kor-Sengoku-Jidai)
-- [Sonic Adventure DX](https://github.com/moonhosang/kor-Sonic-Adventure-DX)
-- [Super Mega Baseball 4](https://github.com/moonhosang/kor-Super-Mega-Baseball-4)
+- [Field of Glory II (필드 오브 글로리 2)](https://github.com/moonhosang/kor-Field-of-Glory-2)
+- [Field of Glory II: Medieval (필드 오브 글로리 2: 미디블)](https://github.com/moonhosang/kor-Field-of-Glory-2-Medieval)
+- [Sengoku Jidai (센고쿠 지다이)](https://github.com/moonhosang/kor-Sengoku-Jidai)
+- [Sonic Adventure DX (소닉 어드벤처 DX)](https://github.com/moonhosang/kor-Sonic-Adventure-DX)
+- [Super Mega Baseball 4 (슈퍼 메가 베이스볼 4)](https://github.com/moonhosang/kor-Super-Mega-Baseball-4)
