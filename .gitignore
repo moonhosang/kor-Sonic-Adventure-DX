@@ -1,0 +1,11 @@
+# 게임 원본 파일과 영어 원문은 올리지 않습니다
+/backup/
+/build/
+/work/*
+!/work/ko.tsv
+!/work/images.txt
+!/work/launcher.txt
+!/work/refs.json
+!/work/payload.bin
+/tools/merge.py
+__pycache__/
