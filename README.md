@@ -77,3 +77,4 @@ Sonic Adventure DX (Steam) 비공식 한국어 패치입니다. 이야기 자막
 - [Warhammer: Vermintide 2 (워해머: 버민타이드 2)](https://github.com/moonhosang/kor-Warhammer-Vermintide-2)
 - [Heroes of Might & Magic III - HD Edition (히어로즈 오브 마이트 앤 매직 3 HD)](https://github.com/moonhosang/kor-Heroes-3-HD)
 - [Mary Skelter Finale (신옥탑 메리스켈터 Finale)](https://github.com/moonhosang/kor-Mary-Skelter-Finale)
+- [XenoShyft (제노쉬프트)](https://github.com/moonhosang/kor-XenoShyft)
